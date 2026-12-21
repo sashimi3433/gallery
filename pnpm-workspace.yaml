@@ -43,6 +43,9 @@ overrides:
   'undici@6': ^6.29.1
   'undici@8': ^8.12.2
   'tar@7': 7.5.24
+  'vitest@3>vite': 7.3.8
+  'vite-node>vite': 7.3.8
+  '@vitest/mocker@3>vite': 7.3.8
   'cross-spawn@7': 7.1.2
   websocket-driver: 0.8.3
 packageExtensions:
