@@ -85,3 +85,4 @@ shamefullyHoist: false
 verifyDepsBeforeRun: install
 minimumReleaseAgeExclude:
   - '@immich/ui@0.83.0'
+trustLockfile: true
